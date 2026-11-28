@@ -1,6 +1,6 @@
 DropX Admin License (based on the MIT License)
 
-Copyright (c) 2026 DataDropX (https://datadropx.net)
+Copyright (c) 2026 AnamSoft (https://AnamSoft.net)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to use,
@@ -12,14 +12,14 @@ the following conditions:
    shall be included in all copies or substantial portions of the Software.
 
 2. Attribution. Any website, application or product built with the Software
-   must keep the "Designed & developed by DataDropX" credit, with its link to
-   https://datadropx.net, visible in the user interface (by default in the
+   must keep the "Designed & developed by AnamSoft" credit, with its link to
+   https://AnamSoft.net, visible in the user interface (by default in the
    footer). The credit may be restyled but must remain readable and linked.
 
 3. Redistribution. You may redistribute the Software, original or modified,
    free of charge, including through template marketplaces and download sites,
-   provided that (a) conditions 1 and 2 are kept, (b) DataDropX is clearly
-   named as the original author with a link to https://datadropx.net, and
+   provided that (a) conditions 1 and 2 are kept, (b) AnamSoft is clearly
+   named as the original author with a link to https://AnamSoft.net, and
    (c) you do not present yourself as the author of the Software.
 
 4. No resale as-is. You may not sell the Software, or a lightly modified

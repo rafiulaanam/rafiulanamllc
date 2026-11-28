@@ -1,7 +1,7 @@
-import { PageHeader } from "@/components/layout/page-header";
-import { Avatar } from "@/components/ui/avatar";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Avatar } from "@dropx/components/ui/avatar";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent } from "@dropx/components/ui/card";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

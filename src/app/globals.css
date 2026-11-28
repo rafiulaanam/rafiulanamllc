@@ -1,4 +1,8 @@
 @import "tailwindcss";
+@import "./admin/dropx.css";
+
+@source "../../adminTemplate";
+@custom-variant dark (&:where(.dropx-dark, .dropx-dark *));
 
 :root {
   --navy: #101828;
@@ -13,9 +17,9 @@
 }
 @theme inline {
   --font-sans: var(--font-geist-sans);
-  --color-primary: var(--blue);
-  --color-background: var(--paper);
-  --color-foreground: var(--ink);
+  --color-primary: var(--dropx-primary, var(--blue));
+  --color-background: var(--dropx-background, var(--paper));
+  --color-foreground: var(--dropx-foreground, var(--ink));
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; color: var(--ink); font-family: var(--font-geist-sans), system-ui, sans-serif; line-height: 1.6; background: var(--paper); }

@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "@dropx/lib/utils";
 import { cva, type VariantProps } from "class-variance-authority";
 
 const buttonVariants = cva(

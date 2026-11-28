@@ -1,10 +1,10 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { cn } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent } from "@dropx/components/ui/card";
+import { Input } from "@dropx/components/ui/input";
+import { cn } from "@dropx/lib/utils";
 import { useState } from "react";
 
 const steps = ["Account", "Personal", "Confirm"];

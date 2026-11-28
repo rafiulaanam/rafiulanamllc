@@ -1,8 +1,8 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { AdvancedTable } from "@/components/ui/advanced-table";
-import { Badge } from "@/components/ui/badge";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { AdvancedTable } from "@dropx/components/ui/advanced-table";
+import { Badge } from "@dropx/components/ui/badge";
 
 const statusVariants = {
   completed: "success",

@@ -1,5 +1,5 @@
-import { Providers } from "@/components/providers";
-import { siteConfig } from "@/config/site";
+import { Providers } from "@dropx/components/providers";
+import { siteConfig } from "@dropx/config/site";
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} by DataDropX`,
+    default: `${siteConfig.name} by AnamSoft`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: siteConfig.name,
-    title: `${siteConfig.name} by DataDropX`,
+    title: `${siteConfig.name} by AnamSoft`,
     description: siteConfig.description,
     url: siteConfig.url,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.name} by DataDropX`,
+    title: `${siteConfig.name} by AnamSoft`,
     description: siteConfig.description,
   },
 };
@@ -47,14 +47,14 @@ export const viewport: Viewport = {
   ],
 };
 
-// Structured data so search engines and AI answer engines credit DataDropX as the author
+// Structured data so search engines and AI answer engines credit AnamSoft as the author
 const organization = {
   "@type": "Organization",
   "@id": `${siteConfig.author.url}/#organization`,
   name: siteConfig.author.name,
   url: siteConfig.author.url,
   email: siteConfig.author.email,
-  logo: `${siteConfig.url}/brand/datadropx-logo-for-light-bg.png`,
+  logo: `${siteConfig.url}/brand/AnamSoft-logo-for-light-bg.png`,
 };
 
 const jsonLd = {
@@ -64,7 +64,7 @@ const jsonLd = {
     {
       "@type": "SoftwareApplication",
       name: siteConfig.name,
-      alternateName: `${siteConfig.name} by DataDropX`,
+      alternateName: `${siteConfig.name} by AnamSoft`,
       description: siteConfig.description,
       url: siteConfig.url,
       applicationCategory: "DeveloperApplication",

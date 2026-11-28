@@ -2,7 +2,7 @@
 // E-commerce Module - Dummy Data
 // ============================================
 
-import type { CartItem, Category, Customer, Order, Product, Review } from "@/types/modules";
+import type { CartItem, Category, Customer, Order, Product, Review } from "@dropx/types/modules";
 
 export const products: Product[] = [
   {

@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guide for AI coding assistants (Claude Code, Cursor, Copilot, Codex and others) working in a project built on **DropX Admin by DataDropX**. Human developers can read it too: it is the short version of the project's conventions.
+Guide for AI coding assistants (Claude Code, Cursor, Copilot, Codex and others) working in a project built on **DropX Admin by AnamSoft**. Human developers can read it too: it is the short version of the project's conventions.
 
 ## Project
 
@@ -65,10 +65,10 @@ This version has breaking changes from older Next.js releases. Before using a Ne
 
 DropX Admin is free to use under the DropX Admin License (see `LICENSE`):
 
-- Keep the "Designed & developed by DataDropX" footer credit and its link to https://datadropx.net. Do not remove or hide `BrandCredit` in `components/layout/footer.tsx` or the auth layout.
-- Redistribution is allowed free of charge, including on template marketplaces, as long as the credit stays and DataDropX is named as the original author. The template itself may not be sold as a paid template, theme or UI kit.
+- Keep the "Designed & developed by AnamSoft" footer credit and its link to https://AnamSoft.net. Do not remove or hide `BrandCredit` in `components/layout/footer.tsx` or the auth layout.
+- Redistribution is allowed free of charge, including on template marketplaces, as long as the credit stays and AnamSoft is named as the original author. The template itself may not be sold as a paid template, theme or UI kit.
 
-Credit: DropX Admin is designed and developed by [DataDropX](https://datadropx.net).
+Credit: DropX Admin is designed and developed by [AnamSoft](https://AnamSoft.net).
 
 <!-- BEGIN:nextjs-agent-rules -->
 

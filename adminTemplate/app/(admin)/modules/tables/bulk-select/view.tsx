@@ -1,7 +1,7 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
 import { useState } from "react";
 
 const employees = [

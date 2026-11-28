@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "@dropx/lib/utils";
 import { ChevronDown } from "lucide-react";
 import { Field, fieldClass, fieldId } from "./input";
 

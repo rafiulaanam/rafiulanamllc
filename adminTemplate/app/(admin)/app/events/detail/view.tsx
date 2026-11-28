@@ -1,12 +1,12 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Avatar } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { cn } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Avatar } from "@dropx/components/ui/avatar";
+import { Badge } from "@dropx/components/ui/badge";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { Input } from "@dropx/components/ui/input";
+import { cn } from "@dropx/lib/utils";
 import {
   Briefcase,
   Calendar,
@@ -26,7 +26,8 @@ import {
   Video,
   X,
 } from "lucide-react";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import { templateHref } from "@dropx/components/layout/template-link";
 import { useMemo, useState } from "react";
 
 interface Attendee {
@@ -124,6 +125,7 @@ const statusTabs: { id: "all" | Attendee["status"]; label: string }[] = [
 
 export default function EventDetailPage() {
   const router = useRouter();
+  const pathname = usePathname();
   const [going, setGoing] = useState(false);
   const [maybe, setMaybe] = useState(false);
   const [saved, setSaved] = useState(false);
@@ -192,7 +194,7 @@ export default function EventDetailPage() {
         description="Review event information, RSVP, and manage attendees."
         actions={
           <div className="flex flex-wrap gap-2">
-            <Button variant="outline" onClick={() => router.push("/app/events/list")}>
+            <Button variant="outline" onClick={() => router.push(templateHref("/app/events/list", pathname))}>
               <ChevronLeft className="h-4 w-4" />
               Back
             </Button>
@@ -200,7 +202,7 @@ export default function EventDetailPage() {
               <Star className={cn("h-4 w-4", saved && "fill-amber-400 text-amber-400")} />
               {saved ? "Saved" : "Save"}
             </Button>
-            <Button variant="outline" onClick={() => router.push("/app/events/create")}>
+            <Button variant="outline" onClick={() => router.push(templateHref("/app/events/create", pathname))}>
               <Pencil className="h-4 w-4" />
               Edit
             </Button>

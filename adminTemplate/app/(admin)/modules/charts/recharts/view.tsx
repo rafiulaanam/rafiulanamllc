@@ -1,7 +1,7 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
 import {
   Bar,
   BarChart,
@@ -13,7 +13,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { axisTick, chartColors, tooltipProps } from "@/lib/chart-theme";
+import { axisTick, chartColors, tooltipProps } from "@dropx/lib/chart-theme";
 
 const barData = [
   { month: "Jan", revenue: 4000 },

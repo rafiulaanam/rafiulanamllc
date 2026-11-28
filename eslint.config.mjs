@@ -4,5 +4,5 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 const compat = new FlatCompat({ baseDirectory: import.meta.dirname });
 export default defineConfig([
   ...compat.extends('next/core-web-vitals', 'next/typescript'),
-  globalIgnores(['.next/**', '.next-*/**', 'next-env.d.ts', 'playwright-report/**', 'test-results/**', 'src/generated/prisma/**']),
+  globalIgnores(['.next/**', '.next-*/**', 'adminTemplate/**', 'next-env.d.ts', 'playwright-report/**', 'test-results/**', 'src/generated/prisma/**']),
 ]);

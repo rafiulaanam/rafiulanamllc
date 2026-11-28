@@ -2,7 +2,7 @@
 // CRM Module - Dummy Data
 // ============================================
 
-import type { Activity, Contact, CrmStats, Deal, PipelineStage } from "@/types/modules";
+import type { Activity, Contact, CrmStats, Deal, PipelineStage } from "@dropx/types/modules";
 
 export const contacts: Contact[] = [
   {

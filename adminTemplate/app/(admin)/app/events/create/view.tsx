@@ -1,12 +1,12 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
-import { cn } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Badge } from "@dropx/components/ui/badge";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent } from "@dropx/components/ui/card";
+import { Input } from "@dropx/components/ui/input";
+import { Textarea } from "@dropx/components/ui/textarea";
+import { cn } from "@dropx/lib/utils";
 import {
   Briefcase,
   CalendarPlus,

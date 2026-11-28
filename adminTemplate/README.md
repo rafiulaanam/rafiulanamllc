@@ -1,6 +1,6 @@
 # DropX Admin - Free Tailwind CSS & Next.js Admin Dashboard Website Template
 
-**A free admin dashboard template by [DataDropX](https://datadropx.net).**
+**A free admin dashboard template by [AnamSoft](https://AnamSoft.net).**
 
 DropX Admin is a production-ready dashboard built with Next.js 16, React 19, TypeScript and Tailwind CSS v4. It ships with 8 dashboards, 9 complete apps, 18 authentication screens and 100+ UI components, all with light and dark mode.
 
@@ -146,7 +146,7 @@ config/
   site.ts           Site name, URL, author and demo user
 data/               Typed mock data (CRM, e-commerce, LMS)
 lib/                Helpers (cn, formatters, chart theme)
-public/brand/       DataDropX logo files
+public/brand/       AnamSoft logo files
 store/              Redux store and slices
 types/              Shared TypeScript types
 ```
@@ -185,21 +185,21 @@ DropX Admin is built on these open-source projects:
 - [class-variance-authority](https://github.com/joe-bell/cva) (Apache-2.0)
 - [Geist](https://vercel.com/font) font by Vercel (SIL Open Font License 1.1)
 - Sample video "Big Buck Bunny" © Blender Foundation (CC BY 3.0); sample audio "SoundHelix Song 1" by T. Schürger
-- Demo avatars and brand assets are original work by DataDropX
+- Demo avatars and brand assets are original work by AnamSoft
 
 ## License
 
 Free for personal and commercial use under the [DropX Admin License](LICENSE) (based on MIT):
 
-1. Keep the "Designed & developed by DataDropX" footer credit and its link to [datadropx.net](https://datadropx.net) visible.
-2. You may redistribute DropX Admin, original or modified, free of charge, including on template marketplaces, as long as the credit stays and DataDropX is named as the original author.
+1. Keep the "Designed & developed by AnamSoft" footer credit and its link to [AnamSoft.net](https://AnamSoft.net) visible.
+2. You may redistribute DropX Admin, original or modified, free of charge, including on template marketplaces, as long as the credit stays and AnamSoft is named as the original author.
 3. Do not sell DropX Admin itself as a paid template, theme or UI kit. Selling the websites and apps you build with it is fine.
 
 ## Author
 
-**DataDropX** · Distributed by <a href="https://themewagon.com" target="_blank" rel="noopener noreferrer">ThemeWagon</a>
+**AnamSoft** · Distributed by <a href="https://themewagon.com" target="_blank" rel="noopener noreferrer">ThemeWagon</a>
 
-- Website: [datadropx.net](https://datadropx.net)
-- Email: [hello@datadropx.net](mailto:hello@datadropx.net)
+- Website: [AnamSoft.net](https://AnamSoft.net)
+- Email: [hello@AnamSoft.net](mailto:hello@AnamSoft.net)
 
 If DropX Admin helps you, a star on GitHub is appreciated.

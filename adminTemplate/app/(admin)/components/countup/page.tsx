@@ -1,6 +1,6 @@
-import { AnimatedCounter } from "@/components/ui/animated-counter";
-import { Card, CardContent } from "@/components/ui/card";
-import { PageHeader } from "@/components/layout/page-header";
+import { AnimatedCounter } from "@dropx/components/ui/animated-counter";
+import { Card, CardContent } from "@dropx/components/ui/card";
+import { PageHeader } from "@dropx/components/layout/page-header";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

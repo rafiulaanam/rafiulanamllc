@@ -13,7 +13,8 @@ export const getSettings = cache(async (): Promise<Settings> => {
 
 export const getBusinesses = cache(async (): Promise<Business[]> => {
   if (!databaseConfigured()) return businesses;
-  return prisma().business.findMany({where:{published:true},orderBy:[{display_order:'asc'},{name:'asc'},{id:'asc'}]});
+  const stored = await prisma().business.findMany({orderBy:[{display_order:'asc'},{name:'asc'},{id:'asc'}]});
+  return stored.length ? stored.filter(business => business.published) : businesses;
 });
 
 export const getSocials = cache(async (): Promise<Social[]> => {

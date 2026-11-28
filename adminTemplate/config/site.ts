@@ -3,15 +3,15 @@ export const siteConfig = {
   description:
     "Free Next.js 16 admin dashboard template with 8 dashboards, apps, auth pages, and 100+ UI components. Built with React 19, TypeScript, and Tailwind CSS v4.",
   version: "1.0.1",
-  url: "https://dropx-admin-datadropx.vercel.app",
+  url: "https://anamsoft.com",
   author: {
-    name: "DataDropX",
-    url: "https://datadropx.net",
-    email: "hello@datadropx.net",
+    name: "AnamSoft",
+    url: "https://AnamSoft.com",
+    email: "hello@AnamSoft.net",
   },
   developer: {
-    name: "DataDropX",
-    url: "https://datadropx.net",
+    name: "AnamSoft",
+    url: "https://AnamSoft.net",
   },
   distributor: {
     name: "ThemeWagon",

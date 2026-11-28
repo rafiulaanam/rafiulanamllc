@@ -1,8 +1,8 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Button } from "@dropx/components/ui/button";
+import { Input } from "@dropx/components/ui/input";
 import { CalendarDays, ChevronLeft, ChevronRight, Plus, Sparkles, X } from "lucide-react";
 import { useEffect, useState } from "react";
 

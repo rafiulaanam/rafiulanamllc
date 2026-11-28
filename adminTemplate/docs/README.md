@@ -1,7 +1,7 @@
 # DropX Admin — Documentation
 
 Welcome to **DropX Admin**, a free admin dashboard template by
-[DataDropX](https://datadropx.net). This guide explains what is in the project
+[AnamSoft](https://AnamSoft.net). This guide explains what is in the project
 and how to set it up.
 
 ## What's included
@@ -76,10 +76,10 @@ Current version: **1.0.1** — see [CHANGELOG](../CHANGELOG.md).
 Free for personal and commercial use under the [DropX Admin License](../LICENSE),
 based on MIT:
 
-1. Keep the "Designed & developed by DataDropX" footer credit and its link to
-   [datadropx.net](https://datadropx.net) visible.
+1. Keep the "Designed & developed by AnamSoft" footer credit and its link to
+   [AnamSoft.net](https://AnamSoft.net) visible.
 2. You may redistribute DropX Admin, original or modified, free of charge,
-   including on template marketplaces, as long as the credit stays and DataDropX
+   including on template marketplaces, as long as the credit stays and AnamSoft
    is named as the original author.
 3. Do not sell DropX Admin itself as a paid template, theme or UI kit. Selling
    the websites and apps you build with it is fine.

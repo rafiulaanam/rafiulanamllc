@@ -1,7 +1,7 @@
 {
   "name": "dropx-admin",
   "version": "1.0.1",
-  "description": "Free admin dashboard template by DataDropX, built with Next.js 16, React 19, TypeScript and Tailwind CSS v4.",
+  "description": "Free admin dashboard template by AnamSoft, built with Next.js 16, React 19, TypeScript and Tailwind CSS v4.",
   "keywords": [
     "admin",
     "admin-template",
@@ -12,13 +12,13 @@
     "typescript",
     "theme",
     "free-template",
-    "datadropx"
+    "AnamSoft"
   ],
   "license": "SEE LICENSE IN LICENSE",
   "author": {
-    "name": "DataDropX",
-    "email": "hello@datadropx.net",
-    "url": "https://datadropx.net"
+    "name": "AnamSoft",
+    "email": "hello@AnamSoft.net",
+    "url": "https://AnamSoft.net"
   },
   "engines": {
     "node": ">=20"

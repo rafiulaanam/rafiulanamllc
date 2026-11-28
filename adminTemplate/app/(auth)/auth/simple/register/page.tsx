@@ -1,8 +1,8 @@
-import { AuthBrand } from "@/components/layout/auth-brand";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { AuthBrand } from "@dropx/components/layout/auth-brand";
+import { Button } from "@dropx/components/ui/button";
+import { Input } from "@dropx/components/ui/input";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@dropx/components/layout/template-link";
 
 export const metadata: Metadata = {
   title: "Register",

@@ -7,7 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ### Changed
 
-- License now permits free redistribution, including on template marketplaces, as long as the "Designed & developed by DataDropX" credit stays and DataDropX is named as the original author. Reselling the template as a paid product is not allowed.
+- License now permits free redistribution, including on template marketplaces, as long as the "Designed & developed by AnamSoft" credit stays and AnamSoft is named as the original author. Reselling the template as a paid product is not allowed.
 - README gains a Download section.
 
 ## [1.0.0] - 2026-10-26
@@ -26,7 +26,7 @@ First public release as a free template under the DropX Admin License.
 - `Select`, `Textarea` and `Checkbox` form primitives sharing one field style
 - Theme-aware chart palette and shared chart tooltip and axis styles
 - Route loading skeleton for the admin area
-- DataDropX branding: logo, favicon, Apple icon, Open Graph image and footer credit
+- AnamSoft branding: logo, favicon, Apple icon, Open Graph image and footer credit
 - Per-page titles, Open Graph and Twitter metadata, `robots.txt` and `sitemap.xml`
 
 ### Accessibility

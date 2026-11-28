@@ -13,10 +13,13 @@ export async function uploadCloudImage(file: FormDataEntryValue | null, folder: 
   } catch {
     throw new AdminInputError('Image uploads are unavailable. Check the server’s Cloudinary configuration.');
   }
-  const publicId = 'rafiul-anam-llc/' + folder + '/' + randomUUID();
+  const filename = randomUUID();
+  const prefix = 'rafiul-anam-llc/' + folder;
+  const publicId = prefix + '/' + filename;
   const upload = await new Promise<import('cloudinary').UploadApiResponse>((resolve,reject) => {
     cloudinary.uploader.upload_stream({
-      ...credentials,public_id:publicId,resource_type:'image',type:'upload',overwrite:false,
+      ...credentials,public_id:filename,public_id_prefix:prefix,use_asset_folder_as_public_id_prefix:false,
+      resource_type:'image',type:'upload',overwrite:false,
     },(error,result) => error || !result ? reject(error ?? new Error('Cloudinary returned no asset.')) : resolve(result)).end(content);
   }).catch((error: unknown) => {
     const status = typeof error === 'object' && error !== null && 'http_code' in error ? error.http_code : undefined;

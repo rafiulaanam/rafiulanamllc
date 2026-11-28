@@ -1,14 +1,14 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Avatar } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { cn } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Avatar } from "@dropx/components/ui/avatar";
+import { Badge } from "@dropx/components/ui/badge";
+import { Button } from "@dropx/components/ui/button";
+import { Card } from "@dropx/components/ui/card";
+import { Input } from "@dropx/components/ui/input";
+import { cn } from "@dropx/lib/utils";
 import { Inbox as InboxIcon, MailOpen, PenSquare, Search, Star, Trash2 } from "lucide-react";
-import Link from "next/link";
+import Link from "@dropx/components/layout/template-link";
 import { useMemo, useState } from "react";
 
 type Label = "work" | "project" | "system" | "meeting" | "social";

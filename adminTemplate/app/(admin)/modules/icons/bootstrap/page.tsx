@@ -1,6 +1,6 @@
-import { PageHeader } from "@/components/layout/page-header";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { IconGrid, type IconGridItem } from "@/components/ui/icon-grid";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { IconGrid, type IconGridItem } from "@dropx/components/ui/icon-grid";
 import {
   ArrowLeft,
   ArrowRight,

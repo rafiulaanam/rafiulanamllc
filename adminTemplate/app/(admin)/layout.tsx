@@ -1,6 +1,6 @@
-import { Footer } from "@/components/layout/footer";
-import { Header } from "@/components/layout/header";
-import { Sidebar } from "@/components/layout/sidebar";
+import { Footer } from "@dropx/components/layout/footer";
+import { Header } from "@dropx/components/layout/header";
+import { Sidebar } from "@dropx/components/layout/sidebar";
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
   return (

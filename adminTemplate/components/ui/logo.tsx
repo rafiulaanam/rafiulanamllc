@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "@dropx/lib/utils";
 import Image from "next/image";
 
 interface LogoMarkProps {
@@ -12,7 +12,7 @@ export function LogoMark({ className, showWordmark = true }: LogoMarkProps) {
       {/* Both icons ship in the HTML; the theme class decides which one shows */}
       <span className="relative flex h-9 w-9 shrink-0 items-center justify-center">
         <Image
-          src="/brand/datadropx-icon-color.png"
+          src="/brand/AnamSoft-icon-color.png"
           alt=""
           width={36}
           height={33}
@@ -20,7 +20,7 @@ export function LogoMark({ className, showWordmark = true }: LogoMarkProps) {
           className="h-auto w-9 dark:hidden"
         />
         <Image
-          src="/brand/datadropx-icon-white.png"
+          src="/brand/AnamSoft-icon-white.png"
           alt=""
           width={36}
           height={33}
@@ -32,7 +32,7 @@ export function LogoMark({ className, showWordmark = true }: LogoMarkProps) {
         <div className="min-w-0">
           <p className="truncate text-[15px] font-bold leading-none text-foreground">DropX Admin</p>
           <p className="mt-1 truncate text-2xs font-semibold uppercase tracking-[0.18em] text-muted-foreground">
-            by DataDropX
+            by AnamSoft
           </p>
         </div>
       )}

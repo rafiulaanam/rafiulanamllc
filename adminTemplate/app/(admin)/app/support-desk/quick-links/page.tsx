@@ -1,5 +1,5 @@
-import { PageHeader } from "@/components/layout/page-header";
-import { Card, CardContent } from "@/components/ui/card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Card, CardContent } from "@dropx/components/ui/card";
 import {
   Book,
   FileText,

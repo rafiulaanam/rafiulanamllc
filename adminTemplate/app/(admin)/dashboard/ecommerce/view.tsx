@@ -1,11 +1,11 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { CreditCard } from "@/components/ui/credit-card";
-import { GradientCard } from "@/components/ui/gradient-card";
-import { categories, customers, orders, products } from "@/data/ecommerce";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Badge } from "@dropx/components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { CreditCard } from "@dropx/components/ui/credit-card";
+import { GradientCard } from "@dropx/components/ui/gradient-card";
+import { categories, customers, orders, products } from "@dropx/data/ecommerce";
 import {
   CreditCard as CreditCardIcon,
   DollarSign,
@@ -23,7 +23,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { axisTick, chartColors, tooltipProps } from "@/lib/chart-theme";
+import { axisTick, chartColors, tooltipProps } from "@dropx/lib/chart-theme";
 
 const monthlySalesData = [
   { month: "Jan", sales: 12400 },

@@ -1,10 +1,10 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { AnimatedProgress } from "@/components/ui/animated-progress";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { GradientCard } from "@/components/ui/gradient-card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { AnimatedProgress } from "@dropx/components/ui/animated-progress";
+import { Badge } from "@dropx/components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { GradientCard } from "@dropx/components/ui/gradient-card";
 import { Briefcase, CheckSquare, Timer, Users } from "lucide-react";
 import {
   Bar,
@@ -16,7 +16,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { axisTick, chartColors, tooltipProps } from "@/lib/chart-theme";
+import { axisTick, chartColors, tooltipProps } from "@dropx/lib/chart-theme";
 
 const tasksByProject = [
   { project: "Website Redesign", todo: 4, inProgress: 6, done: 18 },

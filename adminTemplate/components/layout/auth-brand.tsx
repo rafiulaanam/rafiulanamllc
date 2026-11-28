@@ -1,6 +1,6 @@
-import { LogoMark } from "@/components/ui/logo";
-import { cn } from "@/lib/utils";
-import Link from "next/link";
+import { LogoMark } from "@dropx/components/ui/logo";
+import { cn } from "@dropx/lib/utils";
+import Link from "@dropx/components/layout/template-link";
 
 export function AuthBrand({ className }: { className?: string }) {
   return (
