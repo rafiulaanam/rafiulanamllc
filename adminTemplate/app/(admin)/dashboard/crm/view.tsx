@@ -1,11 +1,11 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { AnimatedProgress } from "@/components/ui/animated-progress";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { GradientCard } from "@/components/ui/gradient-card";
-import { activities, crmStats } from "@/data/crm";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { AnimatedProgress } from "@dropx/components/ui/animated-progress";
+import { Badge } from "@dropx/components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { GradientCard } from "@dropx/components/ui/gradient-card";
+import { activities, crmStats } from "@dropx/data/crm";
 import {
   Calendar,
   DollarSign,
@@ -18,7 +18,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
-import { axisTick, chartColors, tooltipProps } from "@/lib/chart-theme";
+import { axisTick, chartColors, tooltipProps } from "@dropx/lib/chart-theme";
 
 const dealsByStage = [
   { stage: "Qualification", count: 8, value: 240000 },

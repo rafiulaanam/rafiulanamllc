@@ -1,7 +1,7 @@
 "use client";
 
-import { chartColors } from "@/lib/chart-theme";
-import { cn } from "@/lib/utils";
+import { chartColors } from "@dropx/lib/chart-theme";
+import { cn } from "@dropx/lib/utils";
 import { useEffect, useRef, useState } from "react";
 
 type ProgressVariant = "primary" | "success" | "warning" | "danger" | "info" | "gradient";

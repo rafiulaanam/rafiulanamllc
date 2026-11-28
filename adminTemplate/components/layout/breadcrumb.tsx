@@ -1,9 +1,9 @@
 "use client";
 
-import { navigation } from "@/config/navigation";
-import type { NavItem } from "@/types";
+import { navigation } from "@dropx/config/navigation";
+import type { NavItem } from "@dropx/types";
 import { ChevronRight, Home } from "lucide-react";
-import Link from "next/link";
+import Link, { templatePathname } from "@dropx/components/layout/template-link";
 import { usePathname } from "next/navigation";
 
 // Grouping segments like /app or /modules have no page, so only real routes become links
@@ -13,7 +13,7 @@ function collectHrefs(items: NavItem[]): string[] {
 const routeHrefs = new Set(navigation.flatMap((group) => collectHrefs(group.items)));
 
 export function Breadcrumb() {
-  const pathname = usePathname();
+  const pathname = templatePathname(usePathname());
   const segments = pathname.split("/").filter(Boolean);
 
   if (segments.length === 0) return null;

@@ -1,6 +1,6 @@
-import { navigation } from "@/config/navigation";
-import { siteConfig } from "@/config/site";
-import type { NavItem } from "@/types";
+import { navigation } from "@dropx/config/navigation";
+import { siteConfig } from "@dropx/config/site";
+import type { NavItem } from "@dropx/types";
 import type { MetadataRoute } from "next";
 
 // Every page reachable from the sidebar; parent items only toggle submenus

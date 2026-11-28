@@ -1,5 +1,5 @@
-import { Providers } from "@/components/providers";
-import { siteConfig } from "@/config/site";
+import { Providers } from "@dropx/components/providers";
+import { siteConfig } from "@dropx/config/site";
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";

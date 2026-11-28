@@ -3,6 +3,7 @@ import { ArrowUpRight, Inbox, Package, Rows3 } from 'lucide-react';
 import { requireAdmin } from '@/lib/db';
 import { dateLabel } from '@/lib/admin-data';
 import { neonAdminOverview } from '@/lib/neon-admin-data';
+import { Card, CardHeader, CardTitle } from '@dropx/components/ui/card';
 
 export default async function AdminDashboard() {
   const {db} = await requireAdmin();
@@ -18,16 +19,20 @@ export default async function AdminDashboard() {
       <h1>Overview</h1>
       <p>Manage your corporate website and review recent updates.</p>
     </header>
-    <div className="admin-overview-stats">
-      {stats.map(({ label, href, value, icon: Icon }) => <Link key={href} href={href} className="admin-overview-stat">
-        <span className="admin-overview-icon"><Icon size={20} aria-hidden="true" /></span>
-        <ArrowUpRight className="admin-overview-arrow" size={18} aria-hidden="true" />
-        <span className="admin-overview-stat-label">{label}</span>
-        <strong>{value}</strong>
+    <div className="mt-5 grid gap-4 sm:grid-cols-2">
+      {stats.map(({ label, href, value, icon: Icon }) => <Link key={href} href={href}>
+        <Card className="flex items-start gap-4 p-5 hover:border-primary/60">
+          <Icon className="h-9 w-9 rounded-lg bg-primary/10 p-2 text-primary" aria-hidden="true" />
+          <div className="flex-1">
+            <p className="text-sm text-muted-foreground">{label}</p>
+            <strong className="text-2xl tabular-nums text-card-foreground">{value}</strong>
+          </div>
+          <ArrowUpRight className="text-muted-foreground" size={18} aria-hidden="true" />
+        </Card>
       </Link>)}
     </div>
-    <section className="admin-workspace-card" aria-labelledby="admin-activity-title">
-      <div className="admin-workspace-card-heading"><Rows3 size={19} aria-hidden="true" /><h2 id="admin-activity-title">Recent activity</h2></div>
+    <Card className="mt-5" role="region" aria-labelledby="admin-activity-title">
+      <CardHeader className="flex items-center gap-2 pb-4 text-card-foreground"><Rows3 size={19} aria-hidden="true" /><CardTitle id="admin-activity-title">Recent activity</CardTitle></CardHeader>
       {activity.length ? <div className="admin-table-scroll"><table className="admin-table">
         <thead><tr><th scope="col">Item</th><th scope="col">Type</th><th scope="col">Last updated</th></tr></thead>
         <tbody>{activity.map(item => <tr key={item.group + item.id}>
@@ -36,7 +41,7 @@ export default async function AdminDashboard() {
           <td><time dateTime={item.updated_at}>{dateLabel(item.updated_at)}</time></td>
         </tr>)}</tbody>
       </table></div> : <p className="admin-workspace-empty">No recent activity.</p>}
-    </section>
+    </Card>
   </>;
 }
 

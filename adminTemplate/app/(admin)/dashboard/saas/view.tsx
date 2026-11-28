@@ -1,9 +1,9 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { AnimatedProgress } from "@/components/ui/animated-progress";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { GradientCard } from "@/components/ui/gradient-card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { AnimatedProgress } from "@dropx/components/ui/animated-progress";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { GradientCard } from "@dropx/components/ui/gradient-card";
 import { DollarSign, Heart, TrendingUp, UserMinus } from "lucide-react";
 import {
   Area,
@@ -17,7 +17,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { axisTick, chartColors, tooltipProps } from "@/lib/chart-theme";
+import { axisTick, chartColors, tooltipProps } from "@dropx/lib/chart-theme";
 
 const mrrGrowthData = [
   { month: "Sep", mrr: 28400 },

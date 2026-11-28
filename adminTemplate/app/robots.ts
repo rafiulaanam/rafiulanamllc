@@ -1,4 +1,4 @@
-import { siteConfig } from "@/config/site";
+import { siteConfig } from "@dropx/config/site";
 import type { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {

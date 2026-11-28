@@ -1,4 +1,4 @@
-import { cn, getInitials } from "@/lib/utils";
+import { cn, getInitials } from "@dropx/lib/utils";
 import Image from "next/image";
 
 interface AvatarProps {

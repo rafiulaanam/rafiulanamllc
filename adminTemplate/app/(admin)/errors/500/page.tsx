@@ -1,6 +1,6 @@
-import { Button } from "@/components/ui/button";
+import { Button } from "@dropx/components/ui/button";
 import type { Metadata } from "next";
-import Link from "next/link";
+import Link from "@dropx/components/layout/template-link";
 
 export const metadata: Metadata = {
   title: "500 - Server Error",

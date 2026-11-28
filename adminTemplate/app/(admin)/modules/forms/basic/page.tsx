@@ -1,9 +1,9 @@
-import { PageHeader } from "@/components/layout/page-header";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { Textarea } from "@/components/ui/textarea";
-import { Checkbox } from "@/components/ui/checkbox";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { Input } from "@dropx/components/ui/input";
+import { Select } from "@dropx/components/ui/select";
+import { Textarea } from "@dropx/components/ui/textarea";
+import { Checkbox } from "@dropx/components/ui/checkbox";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

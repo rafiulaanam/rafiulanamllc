@@ -2,7 +2,7 @@
 // LMS Module - Dummy Data
 // ============================================
 
-import type { Course, Enrollment, Instructor, LmsStats, Quiz } from "@/types/modules";
+import type { Course, Enrollment, Instructor, LmsStats, Quiz } from "@dropx/types/modules";
 
 export const courses: Course[] = [
   {

@@ -1,10 +1,10 @@
 "use client";
 
-import { demoUser } from "@/config/site";
-import { cn, getInitials } from "@/lib/utils";
+import { demoUser } from "@dropx/config/site";
+import { cn, getInitials } from "@dropx/lib/utils";
 import { ChevronDown, Lock, LogOut, Settings, ShieldCheck, User } from "lucide-react";
-import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
+import Link from "@dropx/components/layout/template-link";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 
 const menuItems = [
   { label: "My Profile", href: "/pages/user/profile", icon: User },
@@ -12,8 +12,9 @@ const menuItems = [
   { label: "Lock Screen", href: "/auth/simple/lock-screen", icon: Lock },
 ];
 
-export function UserMenu() {
+export function UserMenu({ account }: {account?: {name: string; signOut: ReactNode}}) {
   const [open, setOpen] = useState(false);
+  const person = account ? {name:account.name, role:"Administrator", email:null} : demoUser;
   const rootRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
 
@@ -51,13 +52,13 @@ export function UserMenu() {
         className="flex h-9 items-center gap-2 rounded-xl border border-border/80 bg-background px-1 shadow-card transition-colors hover:border-primary/30 hover:bg-primary/5 sm:px-2.5"
       >
         <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-primary to-teal-500 text-2xs font-bold text-white">
-          {getInitials(demoUser.name)}
+          {getInitials(person.name)}
         </span>
         <span className="hidden text-left md:block">
-          <span className="block text-xs font-semibold leading-none">{demoUser.name}</span>
+          <span className="block max-w-32 truncate text-xs font-semibold leading-none">{person.name}</span>
           <span className="mt-0.5 flex items-center gap-1 text-2xs text-muted-foreground">
             <ShieldCheck className="h-3 w-3 text-success" />
-            {demoUser.role}
+            {person.role}
           </span>
         </span>
         <ChevronDown
@@ -75,11 +76,11 @@ export function UserMenu() {
           className="absolute right-0 top-full z-50 mt-2 w-60 rounded-xl border border-border bg-card p-1.5 shadow-dropdown"
         >
           <div className="border-b border-border px-2.5 pb-2.5 pt-1.5">
-            <p className="truncate text-sm font-semibold">{demoUser.name}</p>
-            <p className="truncate text-xs text-muted-foreground">{demoUser.email}</p>
+            <p className="truncate text-sm font-semibold">{person.name}</p>
+            <p className="truncate text-xs text-muted-foreground">{person.email ?? person.role}</p>
           </div>
           <div className="py-1">
-            {menuItems.map(({ label, href, icon: Icon }) => (
+            {account ? <a href="/" role="menuitem" className={itemClass}>View public site</a> : menuItems.map(({ label, href, icon: Icon }) => (
               <Link
                 key={href}
                 href={href}
@@ -93,7 +94,7 @@ export function UserMenu() {
             ))}
           </div>
           <div className="border-t border-border pt-1">
-            <Link
+            {account ? account.signOut : <Link
               href="/auth/simple/login"
               role="menuitem"
               onClick={() => setOpen(false)}
@@ -101,7 +102,7 @@ export function UserMenu() {
             >
               <LogOut className="h-4 w-4" />
               Sign Out
-            </Link>
+            </Link>}
           </div>
         </div>
       )}

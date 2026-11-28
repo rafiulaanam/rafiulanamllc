@@ -1,11 +1,11 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
-import { cartItems } from "@/data";
-import { cn, formatCurrency } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { Input } from "@dropx/components/ui/input";
+import { cartItems } from "@dropx/data";
+import { cn, formatCurrency } from "@dropx/lib/utils";
 import { BadgeDollarSign, CreditCard, Lock, ShieldCheck, Sparkles, Truck, X } from "lucide-react";
 import { useMemo, useState } from "react";
 

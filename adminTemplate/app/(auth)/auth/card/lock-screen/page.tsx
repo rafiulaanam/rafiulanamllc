@@ -1,7 +1,7 @@
-import { AuthBrand } from "@/components/layout/auth-brand";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Input } from "@/components/ui/input";
+import { AuthBrand } from "@dropx/components/layout/auth-brand";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { Input } from "@dropx/components/ui/input";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

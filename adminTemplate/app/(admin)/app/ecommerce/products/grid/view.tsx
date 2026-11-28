@@ -1,15 +1,15 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent } from "@/components/ui/card";
-import { EmptyState } from "@/components/ui/empty-state";
-import { GradientCard } from "@/components/ui/gradient-card";
-import { Input } from "@/components/ui/input";
-import { Select } from "@/components/ui/select";
-import { products } from "@/data";
-import { cn, formatCurrency } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Badge } from "@dropx/components/ui/badge";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent } from "@dropx/components/ui/card";
+import { EmptyState } from "@dropx/components/ui/empty-state";
+import { GradientCard } from "@dropx/components/ui/gradient-card";
+import { Input } from "@dropx/components/ui/input";
+import { Select } from "@dropx/components/ui/select";
+import { products } from "@dropx/data";
+import { cn, formatCurrency } from "@dropx/lib/utils";
 import {
   AlertTriangle,
   BadgeDollarSign,
@@ -32,7 +32,7 @@ import {
   X,
   Zap,
 } from "lucide-react";
-import Link from "next/link";
+import Link from "@dropx/components/layout/template-link";
 import { useMemo, useState } from "react";
 
 const PAGE_SIZE = 8;

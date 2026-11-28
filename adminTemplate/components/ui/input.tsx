@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "@dropx/lib/utils";
 
 // Shared look for every text-like control (Input, Select, Textarea)
 export const fieldClass = cn(

@@ -1,6 +1,6 @@
-import { PageHeader } from "@/components/layout/page-header";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent } from "@/components/ui/card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Badge } from "@dropx/components/ui/badge";
+import { Card, CardContent } from "@dropx/components/ui/card";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

@@ -1,18 +1,20 @@
 "use client";
 
-import { navigation } from "@/config/navigation";
-import { cn } from "@/lib/utils";
-import { useAppDispatch, useAppSelector } from "@/store/hooks";
-import { setSidebarOpen } from "@/store/slices/sidebar-slice";
-import type { NavItem } from "@/types";
-import { LogoMark } from "@/components/ui/logo";
+import { navigation } from "@dropx/config/navigation";
+import { websiteNavigation } from "@dropx/config/website-navigation";
+import { cn } from "@dropx/lib/utils";
+import { useAppDispatch, useAppSelector } from "@dropx/store/hooks";
+import { setSidebarOpen } from "@dropx/store/slices/sidebar-slice";
+import type { NavItem } from "@dropx/types";
+import { LogoMark } from "@dropx/components/ui/logo";
 import { ChevronDown, X } from "lucide-react";
-import Link from "next/link";
+import Link, { inWebsiteAdmin, templatePathname } from "@dropx/components/layout/template-link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 function isRouteActive(pathname: string, href: string): boolean {
-  if (href === "/dashboard") return pathname === "/dashboard";
+  if (href === "/dashboard" || href === "/admin") return pathname === href;
   return pathname === href || pathname.startsWith(href + "/");
 }
 
@@ -23,7 +25,8 @@ interface NavLinkProps {
 }
 
 function NavLink({ item, collapsed, onNavigate }: NavLinkProps) {
-  const pathname = usePathname();
+  const currentPath = usePathname();
+  const pathname = inWebsiteAdmin(item.href) ? currentPath : templatePathname(currentPath);
   const children = item.children ?? [];
   const hasChildren = children.length > 0;
   const childActive = children.some((child) => child.href === pathname);
@@ -117,11 +120,25 @@ function NavLink({ item, collapsed, onNavigate }: NavLinkProps) {
   );
 }
 
-export function Sidebar() {
+export function Sidebar({ brand }: { brand?: {name:string; image:string} }) {
   const { isOpen, isCollapsed } = useAppSelector((state) => state.sidebar);
   const dispatch = useAppDispatch();
   // Only has a visible effect below lg, where the sidebar is an overlay drawer
   const closeMobile = () => dispatch(setSidebarOpen(false));
+  const groups = brand ? [websiteNavigation, ...navigation] : navigation;
+  const home = brand ? "/admin" : "/dashboard";
+
+  useEffect(() => {
+    if (!isOpen) return;
+    document.getElementById("dropx-sidebar-close")?.focus();
+    const close = (event: KeyboardEvent) => {
+      if (event.key !== "Escape") return;
+      dispatch(setSidebarOpen(false));
+      document.getElementById("dropx-sidebar-toggle")?.focus();
+    };
+    document.addEventListener("keydown", close);
+    return () => document.removeEventListener("keydown", close);
+  }, [dispatch, isOpen]);
 
   return (
     <>
@@ -134,32 +151,29 @@ export function Sidebar() {
       )}
 
       <aside
+        id="dropx-admin-sidebar"
         className={cn(
           "fixed inset-y-0 left-0 z-50 flex flex-col border-r border-sidebar-border bg-sidebar transition-all duration-200",
           "lg:relative lg:z-auto",
           isCollapsed ? "w-[60px]" : "w-[252px]",
-          isOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0",
+          isOpen ? "visible translate-x-0" : "invisible -translate-x-full lg:visible lg:translate-x-0",
         )}
       >
         {/* Brand */}
         <div className="flex h-[68px] items-center justify-between border-b border-sidebar-border px-4">
-          {!isCollapsed && (
-            <Link href="/dashboard" aria-label="DropX Admin dashboard" onClick={closeMobile}>
-              <LogoMark />
-            </Link>
-          )}
-          {isCollapsed && (
-            <Link
-              href="/dashboard"
-              aria-label="DropX Admin dashboard"
-              className="mx-auto"
-              onClick={closeMobile}
-            >
-              <LogoMark showWordmark={false} />
-            </Link>
-          )}
+          <Link href={home} aria-label={brand ? brand.name + ' administration' : 'DropX Admin dashboard'}
+            className={cn("flex items-center gap-2", isCollapsed && "mx-auto")} onClick={closeMobile}>
+            {brand ? <>
+              <Image src={brand.image} width={30} height={30} alt="" className="shrink-0 rounded-md bg-white" />
+              {!isCollapsed && <span className="truncate text-xs font-bold tracking-wide text-foreground">{brand.name}</span>}
+            </> : <LogoMark showWordmark={!isCollapsed} />}
+          </Link>
           <button
-            onClick={closeMobile}
+            id="dropx-sidebar-close"
+            onClick={() => {
+              closeMobile();
+              document.getElementById("dropx-sidebar-toggle")?.focus();
+            }}
             className="rounded-md p-1 text-muted-foreground hover:text-foreground lg:hidden"
             aria-label="Close sidebar"
           >
@@ -170,7 +184,7 @@ export function Sidebar() {
         {/* Nav */}
         <nav className="flex-1 overflow-y-auto px-3 py-4" aria-label="Main navigation">
           <div className="space-y-6">
-            {navigation.map((group) => (
+            {groups.map((group) => (
               <div key={group.label}>
                 {!isCollapsed && (
                   <p className="mb-1.5 px-3 text-2xs font-semibold uppercase tracking-widest text-muted-foreground">

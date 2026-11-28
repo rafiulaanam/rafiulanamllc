@@ -1,4 +1,4 @@
-import { Skeleton, SkeletonCard, SkeletonTable } from "@/components/ui/skeleton";
+import { Skeleton, SkeletonCard, SkeletonTable } from "@dropx/components/ui/skeleton";
 
 // Shown while an admin page streams in during navigation
 export default function AdminLoading() {

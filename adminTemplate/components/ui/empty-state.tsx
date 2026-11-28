@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "@dropx/lib/utils";
 import { Inbox } from "lucide-react";
 import { Button } from "./button";
 

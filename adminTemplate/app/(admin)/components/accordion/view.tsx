@@ -1,9 +1,9 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { cn } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Badge } from "@dropx/components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { cn } from "@dropx/lib/utils";
 import {
   BarChart3,
   CheckCircle2,

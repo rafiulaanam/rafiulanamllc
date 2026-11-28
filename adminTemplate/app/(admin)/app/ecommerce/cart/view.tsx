@@ -1,12 +1,12 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { EmptyState } from "@/components/ui/empty-state";
-import { cartItems } from "@/data";
-import { cn, formatCurrency } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Badge } from "@dropx/components/ui/badge";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { EmptyState } from "@dropx/components/ui/empty-state";
+import { cartItems } from "@dropx/data";
+import { cn, formatCurrency } from "@dropx/lib/utils";
 import {
   ArrowRight,
   Check,
@@ -21,7 +21,7 @@ import {
   Truck,
   X,
 } from "lucide-react";
-import Link from "next/link";
+import Link from "@dropx/components/layout/template-link";
 import { useState } from "react";
 
 function visualFor(name: string): { icon: typeof Laptop; gradient: string } {

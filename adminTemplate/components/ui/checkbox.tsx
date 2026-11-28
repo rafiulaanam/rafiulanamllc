@@ -1,4 +1,4 @@
-import { cn } from "@/lib/utils";
+import { cn } from "@dropx/lib/utils";
 
 interface CheckboxProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, "type"> {
   label?: React.ReactNode;

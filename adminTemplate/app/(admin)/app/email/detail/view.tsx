@@ -1,12 +1,12 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { Avatar } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
-import { Textarea } from "@/components/ui/textarea";
-import { cn } from "@/lib/utils";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Avatar } from "@dropx/components/ui/avatar";
+import { Badge } from "@dropx/components/ui/badge";
+import { Button } from "@dropx/components/ui/button";
+import { Card } from "@dropx/components/ui/card";
+import { Textarea } from "@dropx/components/ui/textarea";
+import { cn } from "@dropx/lib/utils";
 import {
   ChevronLeft,
   Download,
@@ -24,8 +24,9 @@ import {
   Star,
   Trash2,
 } from "lucide-react";
-import Link from "next/link";
-import { useRouter } from "next/navigation";
+import Link from "@dropx/components/layout/template-link";
+import { usePathname, useRouter } from "next/navigation";
+import { templateHref } from "@dropx/components/layout/template-link";
 import { useState } from "react";
 
 const attachments = [
@@ -40,6 +41,7 @@ let replySeq = 100;
 
 export default function EmailDetailPage() {
   const router = useRouter();
+  const pathname = usePathname();
   const [starred, setStarred] = useState(true);
   const [replyText, setReplyText] = useState("");
   const [replies, setReplies] = useState<ReplyItem[]>([]);
@@ -62,7 +64,7 @@ export default function EmailDetailPage() {
         description="View email message."
         actions={
           <div className="flex flex-wrap gap-2">
-            <Button variant="outline" size="sm" onClick={() => router.push("/app/email/inbox")}>
+            <Button variant="outline" size="sm" onClick={() => router.push(templateHref("/app/email/inbox", pathname))}>
               <ChevronLeft className="h-4 w-4" />
               Back
             </Button>
@@ -70,11 +72,11 @@ export default function EmailDetailPage() {
               <Star className={cn("h-4 w-4", starred && "fill-warning text-warning")} />
               {starred ? "Starred" : "Star"}
             </Button>
-            <Button variant="outline" size="sm" onClick={() => router.push("/app/email/compose")}>
+            <Button variant="outline" size="sm" onClick={() => router.push(templateHref("/app/email/compose", pathname))}>
               <Forward className="h-4 w-4" />
               Forward
             </Button>
-            <Button variant="destructive" size="sm" onClick={() => router.push("/app/email/inbox")}>
+            <Button variant="destructive" size="sm" onClick={() => router.push(templateHref("/app/email/inbox", pathname))}>
               <Trash2 className="h-4 w-4" />
               Delete
             </Button>

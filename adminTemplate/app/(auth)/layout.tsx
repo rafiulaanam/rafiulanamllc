@@ -1,4 +1,4 @@
-import { BrandCredit } from "@/components/layout/footer";
+import { BrandCredit } from "@dropx/components/layout/footer";
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
   return (

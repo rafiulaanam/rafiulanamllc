@@ -1,9 +1,9 @@
-import { PageHeader } from "@/components/layout/page-header";
-import { Avatar } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { GradientCard } from "@/components/ui/gradient-card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Avatar } from "@dropx/components/ui/avatar";
+import { Badge } from "@dropx/components/ui/badge";
+import { Button } from "@dropx/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { GradientCard } from "@dropx/components/ui/gradient-card";
 import { DollarSign, Star, Users } from "lucide-react";
 import type { Metadata } from "next";
 

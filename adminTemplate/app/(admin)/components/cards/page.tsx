@@ -1,5 +1,5 @@
-import { PageHeader } from "@/components/layout/page-header";
-import { Button } from "@/components/ui/button";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { Button } from "@dropx/components/ui/button";
 import {
   Card,
   CardContent,
@@ -7,7 +7,7 @@ import {
   CardFooter,
   CardHeader,
   CardTitle,
-} from "@/components/ui/card";
+} from "@dropx/components/ui/card";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {

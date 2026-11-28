@@ -1,10 +1,10 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { CircularProgress } from "@/components/ui/animated-progress";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { GradientCard } from "@/components/ui/gradient-card";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { CircularProgress } from "@dropx/components/ui/animated-progress";
+import { Badge } from "@dropx/components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { GradientCard } from "@dropx/components/ui/gradient-card";
 import { CheckCircle2, Clock, Inbox, Star } from "lucide-react";
 import {
   Bar,
@@ -17,7 +17,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { axisTick, chartColors, tooltipProps } from "@/lib/chart-theme";
+import { axisTick, chartColors, tooltipProps } from "@dropx/lib/chart-theme";
 
 const ticketsOverTime = [
   { day: "Mon", opened: 12, resolved: 9 },

@@ -1,12 +1,12 @@
 "use client";
 
-import { PageHeader } from "@/components/layout/page-header";
-import { AnimatedProgress, CircularProgress } from "@/components/ui/animated-progress";
-import { Avatar } from "@/components/ui/avatar";
-import { Badge } from "@/components/ui/badge";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { GradientCard } from "@/components/ui/gradient-card";
-import { courses, enrollments, instructors, lmsStats, quizzes } from "@/data/lms";
+import { PageHeader } from "@dropx/components/layout/page-header";
+import { AnimatedProgress, CircularProgress } from "@dropx/components/ui/animated-progress";
+import { Avatar } from "@dropx/components/ui/avatar";
+import { Badge } from "@dropx/components/ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "@dropx/components/ui/card";
+import { GradientCard } from "@dropx/components/ui/gradient-card";
+import { courses, enrollments, instructors, lmsStats, quizzes } from "@dropx/data/lms";
 import { Award, BookOpen, GraduationCap, Star, Users, Wallet } from "lucide-react";
 import {
   Area,
@@ -19,7 +19,7 @@ import {
   XAxis,
   YAxis,
 } from "recharts";
-import { axisTick, chartColors, tooltipProps } from "@/lib/chart-theme";
+import { axisTick, chartColors, tooltipProps } from "@dropx/lib/chart-theme";
 
 const enrollmentTrend = [
   { month: "Sep", enrollments: 420, completions: 240 },
